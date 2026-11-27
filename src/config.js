@@ -3,9 +3,9 @@
 export const BUSINESS = {
   name: "Printsall",
   tagline: "Print it. Wear it. Hang it.",
-  whatsapp: "919999999999", // <-- your WhatsApp number
-  phone: "+919999999999", // <-- your calling number
-  phoneDisplay: "+91 99999 99999", // <-- shown on the page
+  whatsapp: "919390286430", // <-- your WhatsApp number
+  phone: "+919390286430", // <-- your calling number
+  phoneDisplay: "+919390286430", // <-- shown on the page
   email: "printsall.1.1@gmail.com",
   instagram: "https://instagram.com/akshayfire444",
   instagramHandle: "@akshayfire444",
